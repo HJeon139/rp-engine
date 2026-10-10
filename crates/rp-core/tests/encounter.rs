@@ -136,5 +136,5 @@ fn rules_reject_illegal_commands_without_changing_state() {
         Err(Rejection::NoSuchActor)
     );
     assert_eq!(engine.state().digest(), before);
-    assert!(engine.log().is_empty());
+    assert_eq!(engine.log(), []);
 }
