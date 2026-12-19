@@ -1,6 +1,6 @@
 # rp-engine
 
-An exploratory, Rust-native engine for a single-player, turn-based role-playing game in the style of Baldur's Gate 3,
+An exploratory, Rust-native engine for a single-player, turn-based role-playnig game in the style of Baldur's Gate 3,
 where a local language model plays the dungeon master and the NPCs. The engine's edge is leanness: the model and the
 renderer share one GPU and one memory budget, and the engine decides who gets them, slice by slice.
 
