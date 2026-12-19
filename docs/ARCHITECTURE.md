@@ -35,3 +35,4 @@ One GPU device, one unified memory budget: model decode steps between frames
 2. Renderer spike: one lit tabletop scene with a few glTF characters, a frame graph and render-on-change.
 3. Contention benchmark: model speed alone, then with the spike at 60 fps, 30 fps and render-on-change. The results
    replace the defaults in `rp_sched::Policy`.
+
